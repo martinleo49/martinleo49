@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Leonardo Nobrega 👋
 
-<!--
-**martinleo49/martinleo49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student with a background in QA Engineering (Mate Academy), Foreign Trade (MBA) and International Relations. I work on software testing and on projects that apply data and automation to Foreign Trade and Supply Chain.
 
-Here are some ideas to get you started:
+## QA Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [E-commerce Manual & Exploratory Testing](https://github.com/martinleo49/ecommerce-manual-testing): SauceDemo, 19 test cases and 10 confirmed defects.
+- [Vehicle Insurance Quote Testing](https://github.com/martinleo49/insurance-testing-portfolio): Tricentis Sample App, 22 test cases with boundary values and business rules.
+- [REST API Testing](https://github.com/martinleo49/dummyjson-api-testing): DummyJSON with Postman, 10 test cases and 30 assertions.
+
+## Data & Foreign Trade Projects
+
+- [Procurement & Supplier Performance](https://github.com/martinleo49/procurement-supplier-performance): supplier KPIs and scorecard with PostgreSQL, SQL and Power BI.
+- [International Shipment Tracking](https://github.com/martinleo49/international-shipment-tracking): shipment status, delays and carrier performance with PostgreSQL and Power BI.
+- [Comex Automation Portfolio](https://github.com/martinleo49/comex-automation-portfolio): USD/BRL exchange rate monitor built with n8n.
+
+## Tools
+
+Postman · JavaScript · PostgreSQL · SQL · Power BI · n8n · GitHub
+
+## Currently
+
+Specialization in Logistics and Supply Chain (Uninter), expected March 2027.
