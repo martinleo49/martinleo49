@@ -1,6 +1,6 @@
 # Hi, I'm Leonardo Nobrega 👋
 
-Software Engineering student with a Bachelor's degree in International Relations, an MBA in Foreign Trade and a background in QA Engineering (Mate Academy). I work on software testing and on projects that apply data and automation to Foreign Trade and Supply Chain.
+Software Engineering student with a Bachelor's degree in International Relations, an MBA in Foreign Trade and a background in QA Engineering (Mate Academy). I'm looking for my first opportunity in software testing (QA), and I also build portfolio projects that apply data and automation to Foreign Trade and Supply Chain.
 
 ## QA Projects
 
